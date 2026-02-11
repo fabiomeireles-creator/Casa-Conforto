@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa & Conforto | Loja Completa</title>
+    <style>
+        :root {
+            --primary: #4a6670; /* Cor da logo que criamos */
+            --secondary: #d4b996;
+            --dark: #333;
+            --light: #f4f4f4;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: var(--light); color: var(--dark); }
+        header { background: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .logo { font-weight: bold; font-size: 1.5rem; color: var(--primary); }
+        
+        .container { max-width: 1100px; margin: 2rem auto; background: white; padding: 2rem; border-radius: 8px; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+        
+        /* Área de Mídia */
+        .product-media { display: flex; flex-direction: column; gap: 10px; }
+        .main-view { width: 100%; border-radius: 8px; overflow: hidden; background: #000; height: 400px; display: flex; align-items: center; justify-content: center; }
+        video, img { max-width: 100%; max-height: 100%; }
+        .thumbnails { display: flex; gap: 10px; }
+        .thumb { width: 70px; height: 70px; background: #ddd; border-radius: 4px; cursor: pointer; overflow: hidden; }
+
+        /* Informações */
+        .product-info h1 { margin-top: 0; color: var(--primary); }
+        .price-tag { font-size: 2rem; color: #27ae60; font-weight: bold; margin: 10px 0; }
+        .old-price { font-size: 1rem; color: #999; text-decoration: line-through; }
+        .description { line-height: 1.6; color: #666; margin: 20px 0; }
+        
+        .spec-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .spec-table td { padding: 8px; border-bottom: 1px solid #eee; font-size: 0.9rem; }
+        .spec-label { font-weight: bold; color: var(--primary); width: 40%; }
+
+        .btn-buy { background: var(--primary); color: white; border: none; padding: 1rem 2rem; width: 100%; font-size: 1.2rem; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+        .btn-buy:hover { background: var(--dark); }
+
+        @media (max-width: 768px) { .container { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">CASA & CONFORTO</div>
+    <nav>Slogan: <i>Conforto na casa, tecnologia na mão.</i></nav>
+</header>
+
+<div class="container">
+    <div class="product-media">
+        <div class="main-view">
+            <video controls poster="https://via.placeholder.com/600x400?text=Capa+do+Video">
+                <source src="seu-video.mp4" type="video/mp4">
+                Seu navegador não suporta vídeos.
+            </video>
+        </div>
+        <div class="thumbnails">
+            <div class="thumb"><img src="https://via.placeholder.com/70" alt="foto 1"></div>
+            <div class="thumb"><img src="https://via.placeholder.com/70" alt="foto 2"></div>
+            <div class="thumb"><span>VÍDEO</span></div>
+        </div>
+    </div>
+
+    <div class="product-info">
+        <h1>Smartwatch Pro Connect - Série Gold</h1>
+        <div class="old-price">R$ 549,90</div>
+        <div class="price-tag">R$ 389,00</div>
+        <p>Ou 10x de R$ 38,90 sem juros</p>
+
+        <div class="description">
+            <strong>Descrição:</strong><br>
+            O novo Smartwatch Pro Connect une a elegância que sua casa pede com a tecnologia que sua vida exige. À prova d'água, com medidor de oxigênio e notificações inteligentes.
+        </div>
+
+        <table class="spec-table">
+            <tr><td class="spec-label">Material</td><td>Alumínio e Silicone Aero</td></tr>
+            <tr><td class="spec-label">Conectividade</td><td>Bluetooth 5.2 / Wi-Fi</td></tr>
+            <tr><td class="spec-label">Bateria</td><td>Até 5 dias de uso</td></tr>
+            <tr><td class="spec-label">Garantia</td><td>12 meses</td></tr>
+        </table>
+
+        <br>
+        <button class="btn-buy" onclick="alert('Indo para o Checkout!')">ADICIONAR AO CARRINHO</button>
+    </div>
+</div>
+
+</body>
+</html>
